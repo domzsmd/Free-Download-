@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Download</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f2f6ff;
+    font-family:Arial;
+}
+
+.download-btn{
+    background:#0066ff;
+    color:white;
+    padding:30px 60px;
+    font-size:40px;
+    font-weight:bold;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.download-btn:hover{
+    transform:scale(1.05);
+    background:#004ecc;
+}
+
+</style>
+</head>
+<body>
+
+<button class="download-btn" onclick="openImage()">
+    FREE DOWNLOAD
+</button>
+
+<script>
+
+function openImage(){
+
+    // PALITAN MO ITO NG IMAGE LINK MO
+    const imageURL = "https://i.ibb.co/Q78GVZhF/8405aaef-5f90-4a80-a59b-f63baaf99d49.png";
+
+    window.location.href = imageURL;
+
+}
+
+</script>
+
+</body>
+</html>
